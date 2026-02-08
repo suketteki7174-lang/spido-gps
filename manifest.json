@@ -1,0 +1,20 @@
+{
+  "name": "SUKET TEKI GPS",
+  "short_name": "SUKET TEKI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff7b00",
+  "icons": [
+    {
+      "src": "images.jpg",
+      "sizes": "192x192",
+      "type": "image/jpg"
+    },
+    {
+      "src": "images.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg"
+    }
+  ]
+}
